@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+tests/data/*.mp4
+tests/data/*.players
+tests/data/*_labels.csv
+tests/results/*_fails/

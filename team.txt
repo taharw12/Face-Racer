@@ -1,0 +1,30 @@
+Face Racer — Team Fsociety
+Team leader: طه عبد السميع طه احمد
+Course: Computational Perception (Computer Vision) — Capstone
+
+Name (4 parts)                   | Part | Brief part(s)      | Files
+---------------------------------+------+--------------------+--------------------------------------------------------
+طه عبد السميع طه احمد            | 1    | 1 Face tracker     | vision/face_tracker.py, vision/models.py
+محمد خزاعي عزات محمد             | 2    | 2 Steering         | vision/steering.py, vision/pipeline.py, core/config.py
+عيسي علي حامد عبد الموجود        | 3    | 3 Boost            | vision/boost.py, vision/camera.py
+طه محمد طه مظهر                  | 4    | 4 Game engine      | game/track.py, game/engine.py
+حازم محمد سيد محمود              | 5    | 5 Game design      | graphics/road3d.py, graphics/scene3d.py
+احمد السعودي جاد الكريم جوده     | 6    | 5 Game design, 6   | graphics/sprites_kit.py, graphics/sprites_art.py
+عبد الله محمد عمر محمد           | 7    | 6 Power-ups, 7     | game/powerups.py, game/rival.py, game/sound.py
+محمد احمد قياتي عبد الغني        | 8    | 8 Leaderboard      | game/leaderboard.py, ui/race_hud.py, app/input.py
+يوسف سيد سعد عبد الغني           | 9    | 9 Test lead        | tests/collect.py, tests/evaluate.py, tests/data/, tests/results/
+فارس احمد محمد زايد              | 10   | 10 Report & risks  | report/, ui/menus.py, ui/widgets.py, make_submission.py
+علي محمد السيد إبراهيم           | 11   | shared program     | main.py, app/app.py, app/flow.py
+
+Our parts (the same names are written at the top of every file):
+ 1  Face tracker                — YuNet on every frame, P1/P2 by position, missed frames
+ 2  Steering & settings         — head tilt (atan2 between the eyes), calibration, dead zone, smoothing
+ 3  Boost & camera              — smile value, smoothing, boost on/off; camera thread
+ 4  Game engine                 — road, cars, obstacles, collisions, movement x dt
+ 5  3D graphics                 — chase camera, road, sky, mountains (pseudo-3D)
+ 6  3D art                      — cars, trees, cones, barriers, power-up icons
+ 7  Rival, power-ups & sound    — CPU car, shield / nitro / freeze, sound effects
+ 8  Input, HUD & leaderboard    — keyboard + mouse, race HUD, best times
+ 9  Test lead                   — test videos, hand labels, evaluation, results
+10  Menus, UI & report          — all screens, report (3-5 pages), risks, consent form
+11  Main loop & integration     — the shared program: live loop, camera, speed, connecting all parts

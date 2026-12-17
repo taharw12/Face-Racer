@@ -1,0 +1,17 @@
+=== taha  (p1, 1 player) ===
+labeled frames: 200    face lost on 0 of them
+smile method: mouth
+STEERING accuracy: 80.0%
+steering  (rows = true, columns = program)
+               →LEFT →STRAIGHT    →RIGHT
+LEFT               1        16         0
+STRAIGHT           3       159         0
+RIGHT              0        21         0
+SMILE accuracy: 91.5%
+smile  (rows = true, columns = program)
+           →NO →SMILE
+NO         183      0
+SMILE       17      0
+delay added by smoothing: 0.4 frames = 14 ms  (over 7 changes)
+processing time per frame: mean 7.2 ms, max 52.6 ms  -> up to 140 FPS for the vision part
+wrong frames saved in: C:\COMPUTER VISSION\face_racer_FINAL\tests\results\taha_p1_fails
